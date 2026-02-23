@@ -18,7 +18,7 @@ using namespace std;
 
 void ClearScreen()
 {
-    //cout << "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n";
+    //cout << "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n";
     cout << "\n\n\n";
 }
 
@@ -50,3 +50,4 @@ int main() {
     delete city;
     return 0;
 }//end main
+

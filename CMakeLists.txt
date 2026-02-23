@@ -3,11 +3,9 @@ project(Assignment4)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(Assignment4 main.cpp
-        City.cpp
-        Organism.cpp
-        Human.cpp
-        Zombie.cpp
-)
+# Collect all .cpp sources in src/ and add executable
+file(GLOB SOURCES "${CMAKE_SOURCE_DIR}/src/*.cpp")
+add_executable(Assignment4 ${SOURCES})
 
-
+# Add include directory for headers
+target_include_directories(Assignment4 PRIVATE ${CMAKE_SOURCE_DIR}/include)
