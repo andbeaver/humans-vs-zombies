@@ -70,16 +70,6 @@ Troubleshooting
 - Build errors referencing old file locations: delete `cmake-build-debug` and regenerate.
 - Windows console color issues: colors use Win32 console APIs (no-op on other platforms).
 
-License / Attribution
----------------------
-This project is a small teaching/example simulation; add your preferred license if you plan to publish.
-
-Contact / Next steps
---------------------
-If you'd like, I can:
-- Convert `CMakeLists.txt` to explicitly list sources (instead of GLOB),
-- Add a `.gitignore` to ignore `cmake-build-debug` and other build artifacts,
-- Add a tiny PowerShell `build.ps1` wrapper to automate generation and build.
 
 Enjoy exploring the simulation!
 
