@@ -1,4 +1,4 @@
-Assignment4 — Humans vs Zombies Simulation
+Humans vs Zombies Simulation
 =========================================
 
 Short description
